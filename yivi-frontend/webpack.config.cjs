@@ -53,15 +53,7 @@ module.exports = {
         use: {
           loader: 'babel-loader',
           options: {
-            presets: [
-              [
-                '@babel/preset-env',
-                {
-                  useBuiltIns: 'entry',
-                  corejs: { version: 3.18 },
-                },
-              ],
-            ],
+            presets: ['@babel/preset-env'],
           },
         },
       },

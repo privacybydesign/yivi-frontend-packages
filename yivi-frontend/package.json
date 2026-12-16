@@ -37,8 +37,8 @@
     "@privacybydesign/yivi-css": "*"
   },
   "devDependencies": {
-    "@babel/core": "^7.15.0",
-    "@babel/preset-env": "^7.15.6",
+    "@babel/core": "^8.0.0",
+    "@babel/preset-env": "^8.0.7",
     "@privacybydesign/yivi-client": "*",
     "@privacybydesign/yivi-core": "*",
     "@privacybydesign/yivi-popup": "*",
