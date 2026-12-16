@@ -54,7 +54,7 @@
     "stylelint-prettier": "^5.1.0",
     "stylelint-scss": "^7.5.0",
     "tsdown": "^0.23.7",
-    "typescript": "^5.3.0",
+    "typescript": "^7.0.2",
     "vitest": "^5.1.0",
     "webpack": "^5.113.0",
     "webpack-cli": "^7.3.1"
