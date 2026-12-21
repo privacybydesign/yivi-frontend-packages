@@ -28,7 +28,7 @@
   },
   "devDependencies": {
     "onchange": "^7.1.0",
-    "sass": "^1.108.2",
+    "sass": "^1.109.0",
     "svgo": "^4.1.0",
     "uglifycss": "0.0.29"
   }
