@@ -15,11 +15,11 @@
       "@privacybydesign/yivi-web": "../../../plugins/yivi-web"
     },
     "devDependencies": {
-      "css-loader": "^6.3.0",
+      "css-loader": "^7.1.5",
       "file-loader": "^6.2.0",
-      "style-loader": "^3.3.0",
-      "webpack": "^5.76.3",
-      "webpack-cli": "^4.8.0"
+      "style-loader": "^4.0.0",
+      "webpack": "^5.114.2",
+      "webpack-cli": "^7.3.3"
     },
     "repository": {
       "type": "git",
