@@ -5,7 +5,7 @@ Releases are fully automated by [multi-semantic-release][msr] on top of
 **no `NPM_TOKEN` secret** — npm authenticates via [Trusted Publishing][tp]
 (OIDC).
 
-[msr]: https://github.com/dhoulb/multi-semantic-release
+[msr]: https://github.com/anolilab/semantic-release/tree/main/packages/multi-semantic-release
 [sr]: https://semantic-release.gitbook.io/
 [tp]: https://docs.npmjs.com/trusted-publishers
 

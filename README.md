@@ -496,7 +496,7 @@ just-released one. Non-release commit types (`docs:`, `chore:`, `ci:`,
 See [`release.md`](release.md) for the full mechanism: commit conventions,
 the dependency cascade, beta releases, dry-runs, and troubleshooting.
 
-[msr]: https://github.com/dhoulb/multi-semantic-release
+[msr]: https://github.com/anolilab/semantic-release/tree/main/packages/multi-semantic-release
 [sr]: https://semantic-release.gitbook.io/semantic-release/
 [cc]: https://www.conventionalcommits.org/
 [tp]: https://docs.npmjs.com/trusted-publishers/
