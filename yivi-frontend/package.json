@@ -44,12 +44,12 @@
     "@privacybydesign/yivi-popup": "*",
     "@privacybydesign/yivi-web": "*",
     "babel-loader": "^10.0.0",
-    "core-js": "^3.51.0",
+    "core-js": "^3.52.0",
     "css-loader": "^7.1.5",
     "style-loader": "^4.0.0",
     "ts-loader": "^9.5.0",
-    "webpack": "^5.113.0",
-    "webpack-cli": "^7.3.1"
+    "webpack": "^5.114.1",
+    "webpack-cli": "^7.3.3"
   },
   "repository": {
     "type": "git",
